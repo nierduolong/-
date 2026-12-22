@@ -1,0 +1,47 @@
+【场景1】已有用户 71（正常 Item-CF 推荐）
+
+==================================================================
+用户 71 的 Top-5 推荐
+  生成方式: Item-CF   历史评分数: 38   最强偏好类别: Drama
+                          电影    得分             类别                                                                                                                                                        推荐依据
+     Schindler's List (1993) 1.282      Drama/War 《One Flew Over the Cuckoo's Nest (1975)》(你打5分, 相似度0.40)；《Shawshank Redemption, The (1994)》(你打4分, 相似度0.50)；《Silence of the Lambs, The (1991)》(你打4分, 相似度0.38)
+          Sling Blade (1996) 1.000 Drama/Thriller                           《Silence of the Lambs, The (1991)》(你打4分, 相似度0.35)；《Shawshank Redemption, The (1994)》(你打4分, 相似度0.34)；《Fargo (1996)》(你打4分, 相似度0.31)
+  Usual Suspects, The (1995) 0.910 Crime/Thriller                                                         《Shawshank Redemption, The (1994)》(你打4分, 相似度0.48)；《Silence of the Lambs, The (1991)》(你打4分, 相似度0.43)
+        Seven (Se7en) (1995) 0.811 Crime/Thriller                    《Pulp Fiction (1994)》(你打5分, 相似度0.27)；《Shawshank Redemption, The (1994)》(你打4分, 相似度0.28)；《Silence of the Lambs, The (1991)》(你打4分, 相似度0.26)
+To Kill a Mockingbird (1962) 0.743          Drama                                                   《One Flew Over the Cuckoo's Nest (1975)》(你打5分, 相似度0.39)；《Shawshank Redemption, The (1994)》(你打4分, 相似度0.36)
+
+【场景2】已有用户 405（重度影迷，737 条训练历史）
+
+==================================================================
+用户 405 的 Top-5 推荐
+  生成方式: Item-CF   历史评分数: 737   最强偏好类别: Drama
+                          电影    得分                          类别                                                                                                                                            推荐依据
+It's a Wonderful Life (1946) 1.151                       Drama      《Schindler's List (1993)》(你打5分, 相似度0.33)；《Shawshank Redemption, The (1994)》(你打5分, 相似度0.29)；《Raiders of the Lost Ark (1981)》(你打5分, 相似度0.28)
+          Sling Blade (1996) 1.111              Drama/Thriller 《Usual Suspects, The (1995)》(你打5分, 相似度0.42)；《Shawshank Redemption, The (1994)》(你打5分, 相似度0.34)；《Silence of the Lambs, The (1991)》(你打4分, 相似度0.35)
+            Toy Story (1995) 1.061 Animation/Children's/Comedy    《Star Wars (1977)》(你打5分, 相似度0.28)；《Raiders of the Lost Ark (1981)》(你打5分, 相似度0.28)；《Indiana Jones and the Last Crusade (1989)》(你打5分, 相似度0.23)
+             Die Hard (1988) 0.974             Action/Thriller          《Fugitive, The (1993)》(你打5分, 相似度0.38)；《Raiders of the Lost Ark (1981)》(你打5分, 相似度0.31)；《Empire Strikes Back, The (1980)》(你打5分, 相似度0.28)
+                Fargo (1996) 0.966        Crime/Drama/Thriller            《Godfather, The (1972)》(你打5分, 相似度0.34)；《Usual Suspects, The (1995)》(你打5分, 相似度0.33)；《Shawshank Redemption, The (1994)》(你打5分, 相似度0.29)
+
+【场景3】新用户 9999（无任何历史 -> 热门兜底，且满足最低评分人数）
+
+==================================================================
+用户 9999 的 Top-5 推荐
+  生成方式: 热门兜底（冷启动/无候选）   历史评分数: 0   最强偏好类别: —
+                              电影    得分                              类别           推荐依据
+                Star Wars (1977) 371.0 Action/Adventure/Romance/Sci-Fi 用户无历史交互，按热门度推荐
+                    Fargo (1996) 308.0            Crime/Drama/Thriller 用户无历史交互，按热门度推荐
+       Return of the Jedi (1983) 284.0 Action/Adventure/Romance/Sci-Fi 用户无历史交互，按热门度推荐
+  Raiders of the Lost Ark (1981) 259.0                Action/Adventure 用户无历史交互，按热门度推荐
+Silence of the Lambs, The (1991) 253.0                  Drama/Thriller 用户无历史交互，按热门度推荐
+
+【场景4】失效案例：有历史但 CF 无法产生候选的用户 80（热门兜底）
+
+==================================================================
+用户 80 的 Top-5 推荐
+  生成方式: Item-CF + 热门补齐   历史评分数: 4   最强偏好类别: Drama
+                                         电影      得分                              类别                                                                        推荐依据
+                         Ulee's Gold (1997)   0.443                           Drama                                         《Ulee's Gold (1997)》(你打4分, 相似度0.44)
+Mrs. Brown (Her Majesty, Mrs. Brown) (1997)   0.239                   Drama/Romance 《Ulee's Gold (1997)》(你打4分, 相似度0.24)；《Full Monty, The (1997)》(你打3分, 相似度0.16)
+                      Ice Storm, The (1997)   0.233                           Drama                                         《Ulee's Gold (1997)》(你打4分, 相似度0.23)
+                       Fly Away Home (1996)   0.077            Adventure/Children's                                         《Ulee's Gold (1997)》(你打4分, 相似度0.08)
+                           Star Wars (1977) 371.000 Action/Adventure/Romance/Sci-Fi                                                            热门兜底（满足最少评分人数要求）
