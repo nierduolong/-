@@ -1,0 +1,5 @@
+{
+  "top_k": 10,
+  "min_overlap": 50,
+  "rank_mode": "pos_sum"
+}

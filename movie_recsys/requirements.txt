@@ -1,0 +1,4 @@
+# 运行环境：Python 3.10（本机验证于 3.10.11）
+numpy>=1.24
+pandas>=2.0
+scikit-learn>=1.2

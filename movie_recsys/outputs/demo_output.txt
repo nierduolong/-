@@ -1,0 +1,48 @@
+[去重] 片目同名归并 18 条 -> 并入正身组数 18，评分 100000 -> 99693 条（归并产生新重复 307 条按最早保留）
+【场景1】已有用户 71（正常 Item-CF 推荐）
+
+==================================================================
+用户 71 的 Top-5 推荐
+  生成方式: Item-CF   历史评分数: 38   最强偏好类别: Drama
+                        电影    得分               类别                                                                                                                                                        推荐依据
+Usual Suspects, The (1995) 1.583   Crime/Thriller                    《Pulp Fiction (1994)》(你打5分, 相似度0.34)；《Shawshank Redemption, The (1994)》(你打4分, 相似度0.48)；《Silence of the Lambs, The (1991)》(你打4分, 相似度0.43)
+        Sling Blade (1996) 1.496   Drama/Thriller              《Pulp Fiction (1994)》(你打5分, 相似度0.26)；《One Flew Over the Cuckoo's Nest (1975)》(你打5分, 相似度0.24)；《Silence of the Lambs, The (1991)》(你打4分, 相似度0.35)
+   Schindler's List (1993) 1.282        Drama/War 《One Flew Over the Cuckoo's Nest (1975)》(你打5分, 相似度0.40)；《Shawshank Redemption, The (1994)》(你打4分, 相似度0.50)；《Silence of the Lambs, The (1991)》(你打4分, 相似度0.38)
+        Raging Bull (1980) 1.192            Drama                 《Graduate, The (1967)》(你打5分, 相似度0.28)；《One Flew Over the Cuckoo's Nest (1975)》(你打5分, 相似度0.26)；《2001: A Space Odyssey (1968)》(你打4分, 相似度0.24)
+Wrong Trousers, The (1993) 1.065 Animation/Comedy                                 《Blade Runner (1982)》(你打5分, 相似度0.33)；《Monty Python and the Holy Grail (1974)》(你打5分, 相似度0.28)；《Brazil (1985)》(你打4分, 相似度0.24)
+
+【场景2】已有用户 405（重度影迷，737 条训练历史）
+
+==================================================================
+用户 405 的 Top-5 推荐
+  生成方式: Item-CF   历史评分数: 736   最强偏好类别: Drama
+                          电影    得分                          类别                                                                                                                                         推荐依据
+                Fargo (1996) 2.238        Crime/Drama/Thriller         《Godfather, The (1972)》(你打5分, 相似度0.34)；《Usual Suspects, The (1995)》(你打5分, 相似度0.34)；《Shawshank Redemption, The (1994)》(你打5分, 相似度0.29)
+          Sling Blade (1996) 2.115              Drama/Thriller        《Usual Suspects, The (1995)》(你打5分, 相似度0.42)；《Shawshank Redemption, The (1994)》(你打5分, 相似度0.34)；《Raising Arizona (1987)》(你打5分, 相似度0.27)
+             Die Hard (1988) 1.782             Action/Thriller       《Fugitive, The (1993)》(你打5分, 相似度0.38)；《Raiders of the Lost Ark (1981)》(你打5分, 相似度0.31)；《Empire Strikes Back, The (1980)》(你打5分, 相似度0.28)
+            Toy Story (1995) 1.699 Animation/Children's/Comedy 《Star Wars (1977)》(你打5分, 相似度0.28)；《Raiders of the Lost Ark (1981)》(你打5分, 相似度0.28)；《Indiana Jones and the Last Crusade (1989)》(你打5分, 相似度0.23)
+It's a Wonderful Life (1946) 1.661                       Drama   《Schindler's List (1993)》(你打5分, 相似度0.33)；《Shawshank Redemption, The (1994)》(你打5分, 相似度0.29)；《Raiders of the Lost Ark (1981)》(你打5分, 相似度0.28)
+
+【场景3】新用户 9999（无任何历史 -> 热门兜底，且满足最低评分人数）
+
+==================================================================
+用户 9999 的 Top-5 推荐
+  生成方式: 热门兜底（冷启动/无候选）   历史评分数: 0   最强偏好类别: —
+                              电影    得分                              类别           推荐依据
+                Star Wars (1977) 371.0 Action/Adventure/Romance/Sci-Fi 用户无历史交互，按热门度推荐
+                    Fargo (1996) 308.0            Crime/Drama/Thriller 用户无历史交互，按热门度推荐
+       Return of the Jedi (1983) 284.0 Action/Adventure/Romance/Sci-Fi 用户无历史交互，按热门度推荐
+  Raiders of the Lost Ark (1981) 259.0                Action/Adventure 用户无历史交互，按热门度推荐
+Silence of the Lambs, The (1991) 253.0                  Drama/Thriller 用户无历史交互，按热门度推荐
+
+【场景4】失效案例：有历史但 CF 无法产生候选的用户 80（热门兜底）
+
+==================================================================
+用户 80 的 Top-5 推荐
+  生成方式: 热门兜底（冷启动/无候选）   历史评分数: 4   最强偏好类别: Drama
+                              电影    得分                              类别           推荐依据
+                Star Wars (1977) 371.0 Action/Adventure/Romance/Sci-Fi 用户无历史交互，按热门度推荐
+                    Fargo (1996) 308.0            Crime/Drama/Thriller 用户无历史交互，按热门度推荐
+       Return of the Jedi (1983) 284.0 Action/Adventure/Romance/Sci-Fi 用户无历史交互，按热门度推荐
+  Raiders of the Lost Ark (1981) 259.0                Action/Adventure 用户无历史交互，按热门度推荐
+Silence of the Lambs, The (1991) 253.0                  Drama/Thriller 用户无历史交互，按热门度推荐
